@@ -60,6 +60,7 @@ public class DepositService {
         } catch (DataIntegrityViolationException e) {
             throw new BadRequest("Duplicate deposit request");
         }
+
         int updatedRows = walletRepo.walletDeposit(userAccount, request.amount());
         log.info(" Initiating deposit of {} to {}",
                 request.amount(),

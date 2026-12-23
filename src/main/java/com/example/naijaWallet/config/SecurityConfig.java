@@ -46,7 +46,9 @@ public class SecurityConfig {
                                 "/naijaWallet/logout",
                                 "/v3/api-docs/**",
                                 "/swagger-ui/**",
-                                "/swagger-ui.html"
+                                "/swagger-ui.html",
+                                "/scalar",
+                                "/scalar/**"
                         )
                         .permitAll()
                         .requestMatchers("/naijaWallet/admin/**").hasAuthority("ROLE_ADMIN")

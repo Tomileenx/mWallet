@@ -40,6 +40,10 @@ jwt:
 server:
   port: ${PORT:8080}
 
+scalar:
+  enabled: true
+  url: /v3/api-docs
+
 springdoc:
   api-docs:
     enabled: true
