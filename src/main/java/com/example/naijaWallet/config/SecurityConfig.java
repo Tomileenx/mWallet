@@ -76,7 +76,8 @@ public class SecurityConfig {
         CorsConfiguration config = new CorsConfiguration();
 
         config.setAllowedOriginPatterns(List.of(
-                "http://localhost:8080"
+                "http://localhost:8080",
+                "https://mwallet-r242.onrender.com"
         ));
 
         config.setAllowedMethods(List.of(

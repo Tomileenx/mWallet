@@ -21,7 +21,8 @@ public class OpenApiConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .servers(List.of(
-                        new Server().url("https://mwallet-production.up.railway.app")
+                        new Server().url("https://mwallet-r242.onrender.com")
+                                .description("NaijaWallet Production Server")
                 ))
                 .components(new Components()
                         .addSecuritySchemes("bearerAuth",
