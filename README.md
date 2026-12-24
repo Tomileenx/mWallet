@@ -206,7 +206,7 @@ mvn spring-boot:run
 Scalar UI is available at
 
 ```
-https://registry.scalar.com/@default-team-w73gl/apis/openapi-definition@latest
+https://mwallet-r242.onrender.com/scalar
 ```
 
 ---
